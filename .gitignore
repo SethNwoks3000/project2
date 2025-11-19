@@ -1,0 +1,32 @@
+# Virtual Environment
+env/
+venv/
+ENV/
+.venv/
+
+# Environment Variables (CRITICAL - Never push to GitHub!)
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / Packaging
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
